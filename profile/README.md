@@ -1,3 +1,7 @@
+[English](#english) | [한국어](#korean)
+
+<a id="korean"></a>
+
 <p align="center"><img src="assets/hero.jpg" alt="" width="100%"></p>
 
 # 필드원랩 Field One Lab
@@ -41,3 +45,40 @@
 
 ---
 상호 필드원랩 (Field One Lab) · contact@fieldonelab.com
+
+## English
+
+### Field One Lab
+
+**Technical services at reasonable prices, delivered remotely.**
+
+Field One Lab works with a network of partners on software development, technical services for government-funded projects, engineering analysis and simulation, and AI solutions. We work online from the initial consultation through delivery and provide a quote once we know the scope.
+
+https://fieldonelab.com · contact@fieldonelab.com · [46-second introduction, without sound](assets/intro.mp4)
+
+### Services
+
+| Service | What we do |
+|---|---|
+| Software development | Business systems for small organizations, including ledgers, settlement and ERP, as well as websites and apps. Work includes sign-in, access controls, backups and consistent design across public and internal screens. |
+| Government-funded projects | Planning materials, testing and reporting for organizations preparing or carrying out projects. |
+| Engineering analysis and simulation | Fluid flow and heat transfer (CFD), structural and stress analysis (FEA), and dynamics. Results include operating conditions, assumptions and limitations. |
+| AI solutions | LLM integration and local model setup. |
+| Partner network | When a project needs additional expertise, we work with trusted partners and specialists. Field One Lab is your point of contact. |
+
+### Working with us
+
+1. Email a sentence or two about the work. We review the scope and provide a quote.
+2. In a video call, we agree on the questions to answer, scope, deadline and price.
+3. Upload drawings, specifications or measurements. We document assumptions and identify missing inputs.
+4. Review preliminary results together on screen and adjust direction as needed.
+5. Receive a report and presentation covering results, assumptions, limitations and next steps, with a video walkthrough.
+
+We distinguish verified findings from estimates, state assumptions and limitations before presenting results, and share material only within the agreed scope.
+
+### Public examples
+
+- [simulation-cases](https://github.com/fieldonelab/simulation-cases) contains two example analyses of public benchmark models, with inputs, scripts, figures, reproduction instructions and limitations. The analyses are illustrative and contain no client data or commissioned results.
+- [ledger-showcase](https://github.com/fieldonelab/ledger-showcase) presents screenshots and features of Field One Lab Ledger, the business system we build and use. Its source code is private.
+
+한국어 README를 고치면 같은 파일의 영문 단락도 함께 고칩니다.
